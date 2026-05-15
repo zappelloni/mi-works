@@ -1,0 +1,18 @@
+{
+  "classificacao_sentimento": [
+    {
+      "input": "Produto excelente",
+      "esperado": "POSITIVO"
+    },
+
+    {
+      "input": "Muito ruim",
+      "esperado": "NEGATIVO"
+    },
+
+    {
+      "input": "Mais ou menos",
+      "esperado": "NEUTRO"
+    }
+  ]
+}
